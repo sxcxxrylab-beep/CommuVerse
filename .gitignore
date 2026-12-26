@@ -1,0 +1,10 @@
+*.zip
+commuverse-backup*.json
+secrets.json
+settings.json
+config.yaml
+data/
+chats/
+characters/
+.env
+.env.*
